@@ -1,3 +1,5 @@
+
+
 <h1 align="center">Vite React Project Boilerplate (TS/JS) (ShadcnUI & Tailwind)</h1>
 <p>
   <img alt="Version" src="https://img.shields.io/badge/version-0.0.0-blue.svg?cacheSeconds=2592000" />
@@ -38,6 +40,8 @@ yarn build or npm run build
 ```
 
 All files you have to deploy will be located at the `dist` directory.
+
+To preview the production build locally, you can run `yarn preview` or `npm run preview`.
 
 
 ## Author
